@@ -605,3 +605,80 @@ a {
     box-shadow: 0 0 20px rgba(56, 169, 255, 0.3);
     display: block;
 }
+/* Hero Section Layout */
+
+#home {
+    min-height: calc(100vh - 80px);
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+}
+
+.hero-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+/* Introduction - Left Side */
+
+.hero-content {
+    flex: 1;
+    order: 1;
+}
+
+/* Profile Image - Right Side */
+
+.profile-image {
+    flex: 0 0 320px;
+    order: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+.profile-image img {
+    width: 300px !important;
+    height: 360px !important;
+    max-width: 100%;
+    object-fit: cover;
+    object-position: center 25%;
+    border-radius: 25px;
+    border: 3px solid #38a9ff;
+    box-shadow: 0 0 25px rgba(56, 169, 255, 0.4);
+    display: block;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    #home {
+        padding: 50px 6%;
+    }
+
+    .hero-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 35px;
+    }
+
+    .profile-image {
+        order: 1;
+        flex: none;
+    }
+
+    .hero-content {
+        order: 2;
+    }
+
+    .profile-image img {
+        width: 220px !important;
+        height: 260px !important;
+    }
+}
