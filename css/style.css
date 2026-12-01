@@ -1,0 +1,257 @@
+?variant="standard" title="style.css – Portfolio Website Design" id="63821"}
+/* =====================================
+   AKSHIT GOSWAMI - DATA SCIENCE PORTFOLIO
+   ===================================== */
+
+
+/* 1. Global Settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #081321;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+
+/* 2. Navigation Bar */
+
+header {
+    background-color: #0d1b2a;
+    padding: 18px 7%;
+    border-bottom: 1px solid #173b5e;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: #38a9ff;
+    font-size: 25px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #38a9ff;
+}
+
+
+/* 3. Common Section Design */
+
+section {
+    padding: 80px 8%;
+}
+
+section h2 {
+    font-size: 32px;
+    color: #38a9ff;
+    margin-bottom: 25px;
+}
+
+
+/* 4. Home Section */
+
+#home {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    background: linear-gradient(120deg, #081321, #102b48);
+}
+
+#home h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+#home h2 {
+    color: #38a9ff;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+#home p {
+    max-width: 650px;
+    font-size: 18px;
+    color: #cbd5e1;
+    margin-bottom: 25px;
+}
+
+#home a {
+    display: inline-block;
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #1677e8;
+    padding: 12px 25px;
+    border-radius: 8px;
+    margin-right: 12px;
+    transition: 0.3s;
+}
+
+#home a:hover {
+    background-color: #38a9ff;
+    transform: translateY(-3px);
+}
+
+
+/* 5. About Section */
+
+#about {
+    background-color: #0d1b2a;
+}
+
+#about p {
+    color: #cbd5e1;
+    font-size: 17px;
+    max-width: 900px;
+}
+
+
+/* 6. Skills Section */
+
+#skills ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    list-style: none;
+}
+
+#skills ul li {
+    background-color: #112a43;
+    padding: 18px;
+    text-align: center;
+    border: 1px solid #24527a;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+#skills ul li:hover {
+    background-color: #1677e8;
+    transform: translateY(-5px);
+}
+
+
+/* 7. Projects Section */
+
+#projects {
+    background-color: #0d1b2a;
+}
+
+#projects h3 {
+    color: #38a9ff;
+    font-size: 21px;
+    margin-top: 25px;
+}
+
+#projects p {
+    color: #cbd5e1;
+    margin-top: 8px;
+}
+
+
+/* 8. Education Section */
+
+#education h3 {
+    color: #38a9ff;
+    margin-top: 20px;
+}
+
+#education p {
+    color: #cbd5e1;
+}
+
+
+/* 9. Contact Section */
+
+#contact {
+    background-color: #0d1b2a;
+}
+
+#contact p {
+    color: #cbd5e1;
+    margin-bottom: 12px;
+}
+
+#contact a {
+    color: #38a9ff;
+    text-decoration: none;
+}
+
+#contact a:hover {
+    color: #ffffff;
+}
+
+
+/* 10. Footer */
+
+footer {
+    background-color: #050d18;
+    text-align: center;
+    padding: 25px;
+    color: #94a3b8;
+    border-top: 1px solid #173b5e;
+}
+
+
+/* 11. Responsive Design */
+
+@media screen and (max-width: 768px) {
+
+    header {
+        padding: 15px 5%;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    #home h1 {
+        font-size: 34px;
+    }
+
+    #home h2 {
+        font-size: 20px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+
+    section h2 {
+        font-size: 27px;
+    }
+
+}
